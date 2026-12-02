@@ -66,7 +66,7 @@
 
 ### Audio and Video
 
-* [Foldergram](https://github.com/foldergram/foldergram) ⭐ 626 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29: Local-only photo and video gallery for folders, with an Instagram-inspired browsing pattern.
+* [Foldergram](https://github.com/foldergram/foldergram) ⭐ 627 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29: Local-only photo and video gallery for folders, with an Instagram-inspired browsing pattern.
 * [Air Drift](https://airdrift.stream/): Live internet radio from around 59,000 stations worldwide, browsable on a 3D globe.
 * [BitMidi](https://bitmidi.com): Listen to your favorite MIDI files.
 * [Clipabay](https://clipabay.com/): Video, audio, music and photo editor that runs in the browser. No uploads, no sign-up, no watermark.
@@ -176,7 +176,7 @@
 
 * [Shiori](https://shiori-v1.vercel.app): Open-source AI study companion — SRS flashcards, GPA predictor, Gemini AI study plans, AI quiz generator, habit tracker. Installable PWA, works offline. Google Classroom sync. [GitHub](https://github.com/kaorii-ako/Shiori-v1) ⭐ 49 | 🐛 6 | 🌐 JavaScript | 📅 2026-07-25
 * [Ordkort](https://ordkort.com): Flashcards with spaced repetition (FSRS) for 60 languages: ready word lists by topic, a dictionary, a grammar book and a translator that explains every word. No account, installable, works offline. [GitHub](https://github.com/silicq/ordkort) ⭐ 19 | 🐛 7 | 🌐 HTML | 📅 2026-11-19
-* [Stackapella](https://app.stackapella.com/): Learn to sing harmony one part at a time, then record each part over the others to stack a whole a cappella arrangement. Installable, open source. [GitHub](https://github.com/Stackapella/stackapella) ⭐ 6 | 🐛 0 | 🌐 PHP | 📅 2026-11-30
+* [Stackapella](https://app.stackapella.com/): Learn to sing harmony one part at a time, then record each part over the others to stack a whole a cappella arrangement. Installable, open source. [GitHub](https://github.com/Stackapella/stackapella) ⭐ 6 | 🐛 0 | 🌐 PHP | 📅 2026-12-01
 * [AshuTeacher](https://ashuteacher.vercel.app): Open-source AI voice blackboard, 195-country syllabus explorer, exam paper solver, and 3D spaced-repetition flashcards in 100+ languages. Installable PWA + Android TWA. [GitHub](https://github.com/sanzaya-p/ashuteacher) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30
 * [AIQ](https://aiq.ph): Free PWA teaching AI literacy to kids ages 5-18, adapting its UI, gamification, and content depth across four age modes (Explorer, Builder, Hacker, Architect). No ads, no account required; curriculum is open-source (CC BY 4.0).
 * [Booksie](https://www.booksie.org/): An open catalog of free picture storybooks for children instantly available for reading.
@@ -196,7 +196,7 @@
 
 ### Games and Entertainment
 
-* [StudyLife](https://studylife-demo.lktec.org): Self-hosted study organizer — calendar, exam/study planner, focus timer, notes and a progress dashboard, installable PWA, plus a family of companion add-ons (browser extensions, CLI, VS Code, Telegram, Discord, Home Assistant...). [GitHub](https://github.com/lukislp/studylife) ⭐ 8 | 🐛 3 | 🌐 C# | 📅 2026-11-30
+* [StudyLife](https://studylife-demo.lktec.org): Self-hosted study organizer — calendar, exam/study planner, focus timer, notes and a progress dashboard, installable PWA, plus a family of companion add-ons (browser extensions, CLI, VS Code, Telegram, Discord, Home Assistant...). [GitHub](https://github.com/lukislp/studylife) ⭐ 9 | 🐛 4 | 🌐 C# | 📅 2026-12-02
 * [2048 Game](https://play2048.co/) 2048 Game
 * [Air Horner](https://airhorner.com/): Air horn sound.
 * [AuraCity](https://auracity.lol): Leaderboard game over 307,000 real places from Overture Maps — farm "Aura" for your favourite bar, cafe or park and push it up the city, country and world rankings.
@@ -316,7 +316,7 @@
 * [OmniTool Hub](https://omnitool.worldsneed.com/) - 50+ privacy-first developer utilities (PDF, JSON, Crypto, JWT) running 100% client-side in browser memory. ([Source Code](https://github.com/Ravik0892/Tools) ⭐ 0 | 🐛 0 | 🌐 HTML | 📅 2026-11-23)
 
 - [Notella](https://github.com/siddharthkp/notella) ⭐ 278 | 🐛 4 | 🌐 JavaScript | 📅 2025-07-15: No fluff notes app.
-- [Focus Flow](https://focusflow.ink): Local-first Pomodoro timer with procedural ambient soundscapes, session goals, and private progress tracking. Fully offline, zero tracking, no sign-up. [GitHub](https://github.com/w3ziqv/focus-flow) ⭐ 3 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-25
+- [Focus Flow](https://focusflow.ink): Local-first Pomodoro timer with procedural ambient soundscapes, session goals, and private progress tracking. Fully offline, zero tracking, no sign-up. [GitHub](https://github.com/w3ziqv/focus-flow) ⭐ 3 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01
 - [FreeBookConvert](https://freebookconvert.com): Offline-capable file converter for ebooks, PDFs, HEIC and images, plus on-device audiobook tools. Files never leave the browser. [GitHub](https://github.com/andrewnakas/freebookconvert) ⭐ 1 | 🐛 1 | 🌐 HTML | 📅 2026-11-20
 - [2brew](https://2brew.github.io/): PWA timer for coffee brewing
 - [A Box of Tools](https://abox.tools/): Free browser tools for images, video, audio, PDFs and text — 35 of them, each doing one job. Everything runs client-side, so no file is ever uploaded; every tool installs as its own PWA and works offline. Open source (MIT), 15 languages.
@@ -561,7 +561,7 @@
 
 ### Service Worker Libraries
 
-* [`Workbox`](https://github.com/GoogleChrome/workbox) ⭐ 13,068 | 🐛 93 | 🌐 JavaScript | 📅 2026-11-15: Javascript Library for building progressive web apps
+* [`Workbox`](https://github.com/GoogleChrome/workbox) ⭐ 13,070 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01: Javascript Library for building progressive web apps
 * [`sw-precache`](https://github.com/GoogleChrome/sw-precache) ⚠️ Archived: A node module to generate service worker code that will precache specific resources
 * [`UpUp`](https://github.com/TalAter/UpUp) ⭐ 4,922 | 🐛 36 | 🌐 JavaScript | 📅 2026-11-13: Makes sure your users can always access your site's content, even when they're on a plane, in an elevator, or 20,000 leagues under the sea
 * [`sw-toolbox`](https://github.com/GoogleChrome/sw-toolbox) ⚠️ Archived: A runtime caching library
@@ -575,7 +575,7 @@
 
 * [`offline-plugin`](https://github.com/NekR/offline-plugin) ⭐ 4,497 | 🐛 110 | 🌐 JavaScript | 📅 2021-11-08: Offline plugin (ServiceWorker, AppCache) for webpack (<http://webpack.github.io/>)
 * [`sw-precache-webpack-plugin`](https://github.com/goldhand/sw-precache-webpack-plugin) ⭐ 1,434 | 🐛 26 | 🌐 JavaScript | 📅 2020-10-15: SW Precache Webpack Plugin
-* [`serviceworker-rails`](https://github.com/rossta/serviceworker-rails) ⭐ 583 | 🐛 11 | 🌐 Ruby | 📅 2026-11-14: Plugin to integrate Service Worker with the Rails asset pipeline.
+* [`serviceworker-rails`](https://github.com/rossta/serviceworker-rails) ⭐ 583 | 🐛 12 | 🌐 Ruby | 📅 2026-12-02: Plugin to integrate Service Worker with the Rails asset pipeline.
 * [`serviceworker-webpack-plugin`](https://github.com/oliviertassinari/serviceworker-webpack-plugin) ⭐ 455 | 🐛 24 | 🌐 JavaScript | 📅 2025-09-20: Simplifies creation of a service worker to serve your webpack bundles.
 * [`filament-pwa`](https://github.com/tomatophp/filament-pwa) ⭐ 97 | 🐛 1 | 🌐 PHP | 📅 2026-11-13: Plugin that turns a Laravel FilamentPHP admin panel into an installable PWA, with the manifest, icons and service worker managed from the panel settings.
 
@@ -627,4 +627,4 @@ Contributions are welcome! Please check the guidelines and open a PR.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
